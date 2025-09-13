@@ -1,0 +1,95 @@
+export default function Home() { return ( <div className="min-h-screen bg-gray-100 text-gray-900 font-serif"> {/* Header */} <header className="sticky top-0 bg-white border-b border-gray-200 z-50 shadow-sm"> <div className="max-w-full flex justify-between items-center px-4 py-3 md:px-6"> <h1 className="text-2xl md:text-3xl font-extrabold tracking-wide text-green-800 uppercase"> Mente Viva </h1> <nav className="md:flex hidden space-x-6 text-gray-700 font-medium text-lg"> <a href="#" className="hover:text-green-700">Inicio</a> <a href="#" className="hover:text-green-700">Noticias</a> <a href="#" className="hover:text-green-700">Testimonios</a> <a href="#" className="hover:text-green-700">Ciencia</a> <a href="#" className="hover:text-green-700">Vida</a> <a href="#" className="hover:text-green-700">Cultura</a> <a href="#" className="hover:text-green-700">Comunidad</a> </nav> <button className="bg-green-700 text-white px-4 py-2 rounded-full hover:bg-green-800 transition md:block hidden"> Suscríbete </button> <button className="md:hidden text-green-800 font-bold">☰</button> </div> </header>
+
+{/* Hero Section */}
+  <section className="relative bg-gradient-to-r from-green-200 via-white to-green-100 py-16 px-4 text-center">
+    <h2 className="text-3xl md:text-5xl font-bold text-green-900 mb-4 leading-tight">
+      Un periódico digital para dar voz, ciencia y esperanza
+    </h2>
+    <p className="text-md md:text-xl text-gray-700 max-w-xl mx-auto">
+      Historias reales, investigación y recursos sobre bipolaridad, depresión y ansiedad. Todo en un solo lugar.
+    </p>
+  </section>
+
+  {/* Featured Grid */}
+  <section className="max-w-full mx-auto px-4 py-12 grid gap-8 md:grid-cols-3">
+    <div className="md:col-span-2 bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <img
+        src="https://source.unsplash.com/1200x600/?mental-health,science"
+        alt="Artículo principal"
+        className="w-full h-64 md:h-80 object-cover"
+      />
+      <div className="p-6">
+        <h3 className="text-2xl md:text-3xl font-bold mb-2 text-green-800">
+          Avances médicos que están transformando la salud mental
+        </h3>
+        <p className="text-gray-700 text-md md:text-lg leading-relaxed">
+          La combinación de terapias innovadoras y nuevas investigaciones ofrece esperanza a millones de personas.
+        </p>
+      </div>
+    </div>
+    <div className="flex flex-col space-y-6">
+      <div className="bg-white rounded-2xl shadow-md p-4 md:p-6 hover:shadow-xl transition">
+        <h4 className="font-bold text-lg md:text-xl mb-1 text-green-900">Vivir con ansiedad</h4>
+        <p className="text-gray-600 text-sm md:text-md">
+          Un testimonio íntimo que refleja los desafíos y la fortaleza detrás de la ansiedad cotidiana.
+        </p>
+      </div>
+      <div className="bg-white rounded-2xl shadow-md p-4 md:p-6 hover:shadow-xl transition">
+        <h4 className="font-bold text-lg md:text-xl mb-1 text-green-900">Arte como refugio</h4>
+        <p className="text-gray-600 text-sm md:text-md">
+          Cómo la pintura, la música y la escritura se convierten en aliados poderosos para sanar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {/* Newsletter */}
+  <section className="bg-green-800 text-white py-12 md:py-16 text-center px-4">
+    <h3 className="text-2xl md:text-3xl font-bold mb-2">Únete a la comunidad Mente Viva</h3>
+    <p className="mb-4 md:mb-6 text-md md:text-lg max-w-lg mx-auto">
+      Cada semana, un resumen con las noticias más importantes, testimonios inspiradores y herramientas prácticas.
+    </p>
+    <div className="flex flex-col sm:flex-row justify-center gap-2">
+      <input
+        type="email"
+        placeholder="Tu correo electrónico"
+        className="px-4 py-3 rounded-full text-gray-800 focus:outline-none flex-1"
+      />
+      <button className="bg-white text-green-800 px-6 py-3 rounded-full font-bold hover:bg-gray-100 transition">
+        Suscribirme
+      </button>
+    </div>
+  </section>
+
+  {/* Footer */}
+  <footer className="bg-gray-900 text-gray-400 py-12 mt-12 px-4">
+    <div className="max-w-full mx-auto grid gap-8 md:grid-cols-3">
+      <div>
+        <h4 className="font-bold text-white mb-2 text-lg md:text-xl">Mente Viva</h4>
+        <p className="text-sm md:text-md leading-relaxed">
+          Un espacio digital creado para derribar estigmas y construir esperanza alrededor de la salud mental.
+        </p>
+      </div>
+      <div>
+        <h4 className="font-bold text-white mb-2 text-lg md:text-xl">Explora</h4>
+        <ul className="space-y-1 text-sm md:text-md">
+          <li><a href="#" className="hover:text-white">Acerca de</a></li>
+          <li><a href="#" className="hover:text-white">Contacto</a></li>
+          <li><a href="#" className="hover:text-white">Políticas de Privacidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 className="font-bold text-white mb-2 text-lg md:text-xl">Síguenos</h4>
+        <p className="text-sm md:text-md mb-2">Encuentra inspiración y comunidad en nuestras redes sociales.</p>
+        <div className="flex space-x-3">
+          <span className="w-8 h-8 bg-green-600 rounded-full"></span>
+          <span className="w-8 h-8 bg-green-600 rounded-full"></span>
+          <span className="w-8 h-8 bg-green-600 rounded-full"></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+); }
+
